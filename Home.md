@@ -1,4 +1,8 @@
-## Reflection on iteration 04
+## Design Hypothesis
+
+Through this prototype and the playtesting sessions coming the week after, I would answer the following question: What visual and structural aspects should I consider in the game design process to keep the game engaging and enjoyable?
+
+### Reflection on iteration 04
 
 After analyzing my playtesters' responses to my playtest questions, I classified their comments into two groups: 
 1. Playtesters' suggestions 
