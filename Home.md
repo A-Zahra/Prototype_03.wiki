@@ -1,6 +1,8 @@
-## Reflection on iteration 4 playtests
+## Reflection on iteration 04
 
-After analyzing my playtesters' responses to my playtest questions, I classified their comments into two groups: 1. Playtesters' suggestions 2. Problems that the playtesters faced.
+After analyzing my playtesters' responses to my playtest questions, I classified their comments into two groups: 
+1. Playtesters' suggestions 
+2. Problems that the playtesters faced.
 
 ### Suggestions
 
