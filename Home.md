@@ -1,6 +1,6 @@
 ## Design Hypothesis
 
-Through this prototype and the playtesting sessions coming the week after, I would answer the following question: What visual and structural aspects should I consider in the game design process to keep the game engaging and enjoyable?
+Through this prototype and the playtesting sessions that came in the weeks after, I tried to answer the following question: What visual and structural aspects should I consider in the game design process to keep the game engaging and enjoyable?
 
 ### Reflection on iteration 04
 
@@ -36,9 +36,10 @@ According to the list that I made based on the playtesters' comments, I applied 
 * Added a color palette to the instructions page to clarify the game's visuals more
 * Modified the game mechanics so there would always be at least a cap that its color and number match the color or the number displayed on the screen.
 
+## Conclusion
 
-
-
+Thanks to the playtest plan I could find the answer to my design hypothesis question. The playtesters' responses to my questions helped me to refine my game's visuals and mechanics. Their clear and noteworthy comments let me find the direction I would like to take for this project. I could find and resolve the errors and deficiencies that I didn't realize during the creation process. For instance, color blind people couldn't play my game if I limited the game mechanic to matching colors only. Or, my game was run much faster on other people's devices as I had forgotten to replace the Update with the FixedUpdate function.
+Finally, my game could get a completely different form and structure if I didn't receive other people's critical suggestions and critics during the creation process.
 
 
 
